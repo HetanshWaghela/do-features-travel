@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 712" width="1200" height="712" role="img" aria-labelledby="title desc">
+<title id="title">The same step starts from two different attention patterns</title><desc id="desc">Case 68, layer 3 head 1. At first A puts over 93 percent on D and C puts almost 60 percent on B. At the new centers B and D are balanced. The signed edit then moves 11.02 percent of attention from D to B for each query.</desc>
+<rect x="0" y="0" width="1200" height="712" rx="0" fill="#f7f4eb"/>
+<text x="50" y="49" fill="#006959" text-anchor="start" font-family="Courier New, Courier, monospace" font-size="21" font-weight="700" letter-spacing="1.5" font-style="normal">TWO HEADS  /  CASE 068</text>
+<text x="1150" y="49" fill="#445872" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="21" font-weight="700" letter-spacing="0" font-style="normal">LAYER 3  ·  HEAD 1 SHOWN</text>
+<path d="M50.00,70.00 L1150.00,70.00" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="134" fill="#101e30" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="48" font-weight="400" letter-spacing="-1" font-style="normal">What changes before the step?</text>
+<rect x="275" y="169" width="17" height="17" rx="2" fill="#006959"/>
+<text x="302" y="186" fill="#101e30" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" letter-spacing="0" font-style="normal">B position</text>
+<rect x="445" y="169" width="17" height="17" rx="2" fill="#a13c1b"/>
+<text x="472" y="186" fill="#101e30" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" letter-spacing="0" font-style="normal">D position</text>
+<rect x="615" y="169" width="17" height="17" rx="2" fill="#cbd2cf"/>
+<text x="642" y="186" fill="#101e30" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" letter-spacing="0" font-style="normal">Other positions</text>
+<text x="987" y="186" fill="#006959" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="24" font-weight="700" letter-spacing="0" font-style="normal">B</text>
+<text x="1144" y="186" fill="#a13c1b" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="24" font-weight="700" letter-spacing="0" font-style="normal">D</text>
+<text x="50" y="233" fill="#101e30" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="32" font-weight="400" letter-spacing="0" font-style="normal">Ask A</text>
+<path d="M159.00,225.00 L1150.00,225.00" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="282" fill="#445872" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" letter-spacing="0" font-style="normal">Original</text>
+<rect x="275" y="260" width="553" height="24" rx="0" fill="#cbd2cf"/>
+<rect x="275" y="260" width="0.0018503696088734089" height="24" rx="0" fill="#006959"/>
+<rect x="275.00185036960886" y="260" width="516.8077539535368" height="24" rx="0" fill="#a13c1b"/>
+<text x="987" y="281" fill="#006959" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">0.000335%</text>
+<text x="1144" y="281" fill="#a13c1b" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">93.46%</text>
+<text x="50" y="330" fill="#445872" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" letter-spacing="0" font-style="normal">Center</text>
+<rect x="275" y="308" width="553" height="24" rx="0" fill="#cbd2cf"/>
+<rect x="275" y="308" width="162.12801264532303" height="24" rx="0" fill="#006959"/>
+<rect x="437.128012645323" y="308" width="162.12801264532303" height="24" rx="0" fill="#a13c1b"/>
+<text x="987" y="329" fill="#006959" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">29.32%</text>
+<text x="1144" y="329" fill="#a13c1b" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">29.32%</text>
+<text x="50" y="378" fill="#445872" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" letter-spacing="0" font-style="normal">Signed step</text>
+<rect x="275" y="356" width="553" height="24" rx="0" fill="#cbd2cf"/>
+<rect x="275" y="356" width="223.05350712512788" height="24" rx="0" fill="#006959"/>
+<rect x="498.0535071251279" y="356" width="101.20251816551811" height="24" rx="0" fill="#a13c1b"/>
+<text x="987" y="377" fill="#006959" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">40.34%</text>
+<text x="1144" y="377" fill="#a13c1b" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">18.30%</text>
+<text x="50" y="451" fill="#101e30" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="32" font-weight="400" letter-spacing="0" font-style="normal">Ask C</text>
+<path d="M159.00,443.00 L1150.00,443.00" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="500" fill="#445872" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" letter-spacing="0" font-style="normal">Original</text>
+<rect x="275" y="478" width="553" height="24" rx="0" fill="#cbd2cf"/>
+<rect x="275" y="478" width="330.6802220013215" height="24" rx="0" fill="#006959"/>
+<rect x="605.6802220013215" y="478" width="0.1231380797448438" height="24" rx="0" fill="#a13c1b"/>
+<text x="987" y="499" fill="#006959" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">59.80%</text>
+<text x="1144" y="499" fill="#a13c1b" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">0.02%</text>
+<text x="50" y="548" fill="#445872" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" letter-spacing="0" font-style="normal">Center</text>
+<rect x="275" y="526" width="553" height="24" rx="0" fill="#cbd2cf"/>
+<rect x="275" y="526" width="165.40168004053322" height="24" rx="0" fill="#006959"/>
+<rect x="440.4016800405332" y="526" width="165.40168004053322" height="24" rx="0" fill="#a13c1b"/>
+<text x="987" y="547" fill="#006959" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">29.91%</text>
+<text x="1144" y="547" fill="#a13c1b" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">29.91%</text>
+<text x="50" y="596" fill="#445872" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="400" letter-spacing="0" font-style="normal">Signed step</text>
+<rect x="275" y="574" width="553" height="24" rx="0" fill="#cbd2cf"/>
+<rect x="275" y="574" width="226.3271745203381" height="24" rx="0" fill="#006959"/>
+<rect x="501.3271745203381" y="574" width="104.47618556072831" height="24" rx="0" fill="#a13c1b"/>
+<text x="987" y="595" fill="#006959" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">40.93%</text>
+<text x="1144" y="595" fill="#a13c1b" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">18.89%</text>
+<path d="M50.00,637.00 L1150.00,637.00" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="682" fill="#101e30" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" letter-spacing="0" font-style="normal">From each center, the same 11.02 percentage points move from D to B.</text>
+</svg>

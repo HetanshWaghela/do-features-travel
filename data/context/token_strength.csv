@@ -1,0 +1,5 @@
+basis,scale,kl_own,kl_foreign,difference_low,difference_high
+mfa,sd3,0.156482,0.044955,0.0331,0.0667
+mfa,sd1,0.018871,0.005241,0.0233,0.0616
+pca,sd3,0.194631,0.05245,0.03,0.0713
+pca,sd1,0.020929,0.005856,0.0201,0.0658

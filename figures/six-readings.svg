@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 608" width="1200" height="608" role="img" aria-labelledby="title desc">
+<title id="title">The six readings on list 68</title><desc id="desc">Two new points on the first background reproduce the step size on the second. At the positive endpoint A changes its B/D preference.</desc>
+<rect x="0" y="0" width="1200" height="608" rx="0" fill="#f7f4eb"/>
+<text x="50" y="49" fill="#006959" text-anchor="start" font-family="Courier New, Courier, monospace" font-size="21" font-weight="700" letter-spacing="1.5" font-style="normal">ONE HEAD  /  CASE 068</text>
+<text x="1150" y="49" fill="#445872" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="21" font-weight="700" letter-spacing="0" font-style="normal">SIGNED CHANGE IN ATTENTION</text>
+<path d="M50.00,70.00 L1150.00,70.00" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="52" y="136" fill="#101e30" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="43" font-weight="400" letter-spacing="0" font-style="normal">Same step, different background</text>
+<text x="52" y="246" fill="#445872" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="41" font-weight="700" letter-spacing="0" font-style="normal">H</text>
+<text x="109" y="244" fill="#445872" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="0" font-style="normal">Original pair</text>
+<text x="322" y="210" fill="#445872" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="0" font-style="normal">H−</text>
+<text x="1078" y="210" fill="#445872" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="0" font-style="normal">H+</text>
+<path d="M322.00,238.00 L1078.00,238.00" stroke="#cbd2cf" stroke-width="2" stroke-dasharray="none"/>
+<path d="M322.00,238.00 L1078.00,238.00" stroke="#445872" stroke-width="5" stroke-dasharray="none"/>
+<path d="M700.00,227.00 L700.00,249.00" stroke="#445872" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="322.00" cy="238.00" r="11" fill="#445872" stroke="none" stroke-width="0"/>
+<circle cx="1078.00" cy="238.00" r="11" fill="#445872" stroke="none" stroke-width="0"/>
+<text x="700" y="208" fill="#445872" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" letter-spacing="0" font-style="normal">Full change</text>
+<text x="52" y="373" fill="#006959" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="41" font-weight="700" letter-spacing="0" font-style="normal">K</text>
+<text x="109" y="371" fill="#006959" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="0" font-style="normal">Two added points</text>
+<path d="M463.01,380.00 L463.01,431.00" stroke="#445872" stroke-width="1.7" stroke-dasharray="4 6"/>
+<text x="463.01058709315976" y="337" fill="#006959" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="0" font-style="normal">K−</text>
+<path d="M936.99,380.00 L936.99,431.00" stroke="#445872" stroke-width="1.7" stroke-dasharray="4 6"/>
+<text x="936.9894129068402" y="337" fill="#006959" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="0" font-style="normal">K+</text>
+<path d="M322.00,365.00 L1078.00,365.00" stroke="#cbd2cf" stroke-width="2" stroke-dasharray="none"/>
+<path d="M463.01,365.00 L936.99,365.00" stroke="#006959" stroke-width="5" stroke-dasharray="none"/>
+<path d="M700.00,354.00 L700.00,376.00" stroke="#006959" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="463.01" cy="365.00" r="11" fill="#006959" stroke="none" stroke-width="0"/>
+<circle cx="936.99" cy="365.00" r="11" fill="#006959" stroke="none" stroke-width="0"/>
+<text x="700" y="335" fill="#006959" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" letter-spacing="0" font-style="normal">62.7% of H</text>
+<rect x="956.9894129068402" y="344" width="129" height="40" rx="0" fill="#f7f4eb"/>
+<text x="964.9894129068402" y="373" fill="#006959" text-anchor="start" font-family="Courier New, Courier, monospace" font-size="25" font-weight="700" letter-spacing="0" font-style="normal">+0.950</text>
+<text x="52" y="500" fill="#a13c1b" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="41" font-weight="700" letter-spacing="0" font-style="normal">L</text>
+<text x="109" y="498" fill="#a13c1b" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="0" font-style="normal">Original pair</text>
+<text x="463.01058709315976" y="464" fill="#a13c1b" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="0" font-style="normal">L−</text>
+<text x="936.9894129068402" y="464" fill="#a13c1b" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="0" font-style="normal">L+</text>
+<path d="M322.00,492.00 L1078.00,492.00" stroke="#cbd2cf" stroke-width="2" stroke-dasharray="none"/>
+<path d="M463.01,492.00 L936.99,492.00" stroke="#a13c1b" stroke-width="5" stroke-dasharray="none"/>
+<path d="M700.00,481.00 L700.00,503.00" stroke="#a13c1b" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="463.01" cy="492.00" r="11" fill="#a13c1b" stroke="none" stroke-width="0"/>
+<circle cx="936.99" cy="492.00" r="11" fill="#a13c1b" stroke="none" stroke-width="0"/>
+<text x="700" y="462" fill="#a13c1b" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" letter-spacing="0" font-style="normal">62.7% of H</text>
+<rect x="956.9894129068402" y="471" width="129" height="40" rx="0" fill="#f7f4eb"/>
+<text x="964.9894129068402" y="500" fill="#a13c1b" text-anchor="start" font-family="Courier New, Courier, monospace" font-size="25" font-weight="700" letter-spacing="0" font-style="normal">−0.402</text>
+<path d="M52.00,541.00 L1148.00,541.00" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="52" y="581" fill="#101e30" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" letter-spacing="0" font-style="normal">Numbers at K+ and L+ show the live B−D score for question A. Positive favors B.</text>
+</svg>

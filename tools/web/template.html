@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-@@SCRIPTHASH@@'; base-uri 'none'; form-action 'none'">
+<title>Do features travel? · Casebook</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header>
+  <div class="mast">
+    <h1>Do features travel?</h1>
+    <span class="caption">Interactive casebook</span>
+    <div aria-hidden="true" class="traces">@@TRACES@@</div>
+  </div>
+</header>
+<main>
+  <noscript>This file needs JavaScript to display the controls. The same results are available from the Python replay.</noscript>
+  <nav aria-label="Experiments">
+    <button type="button" id="feat" aria-pressed="true" aria-controls="features">Features</button>
+    <button type="button" id="ctx" aria-pressed="false" aria-controls="context">Contexts</button>
+    <button type="button" id="att" aria-pressed="false" aria-controls="attention">Attention</button>
+  </nav>
+
+  <section id="features" aria-label="Feature matching">
+    <aside>
+      <h2>Find a partner</h2>
+      <label for="pair">Original pair</label>
+      <select id="pair"></select>
+      <label for="family">Compare with</label>
+      <select id="family"></select>
+      <p id="familyNote"></p>
+      <details>
+        <summary>How to read the ranks</summary>
+        <p>Each number identifies one originally matched pair of factors. The intended partner for pair 40 carries the same label, 40. Search all candidates for the one with the most similar pattern of output changes on 256 held-out prompts.</p>
+        <p>Linear centered kernel alignment (CKA) measures similarity between two sets of responses. We count scores less than 0.0000000001 apart as ties. Some Llama candidates have identical records. Each bar starts at zero and the longest fills the row.</p>
+      </details>
+    </aside>
+    <article>
+      <div class="heading">
+        <h2 id="pairTitle" aria-live="polite"></h2>
+        <span id="pairRank"></span>
+      </div>
+      <p id="winner" class="meta" role="status"></p>
+      <table id="candidates" aria-label="Candidate scores in descending order">
+        <thead><tr><th scope="col">Pair ID</th><th scope="col">Similarity</th><th scope="col">CKA</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p id="winRate" class="observation"></p>
+      <h3>What did the correlation say?</h3>
+      <p id="cca"></p>
+      <p>Canonical correlation analysis (CCA) asks how closely two fitted projections agree on new prompts. The ranking above asks whether a different score, CKA, can pick out the intended partner among alternatives.</p>
+    </article>
+  </section>
+
+  <section id="attention" aria-label="Attention changes" hidden>
+    <aside>
+      <h2>Find a list</h2>
+      <label for="subset">Include</label>
+      <select id="subset"></select>
+      <label for="case">List</label>
+      <div class="choose">
+        <button id="prev" aria-label="Previous list">‹</button>
+        <select id="case" aria-label="List"></select>
+        <button id="next" aria-label="Next list">›</button>
+      </div>
+      <div class="locator">
+        <p id="mapKey"></p>
+        <div id="groupMap" role="group" aria-label="Select a list by word group" aria-describedby="mapHint"></div>
+        <p id="mapHint">Each row is a word group. A dot marks a two-head success. The outline marks the current list. Muted squares are outside the filter. Select a square or use the arrow keys.</p>
+      </div>
+      <details>
+        <summary>How to read the cases</summary>
+        <p>Each list pairs A and C with opposite answers, B and D. A query repeats one of the keys. The model assigns a score to every possible next token.</p>
+        <p>H and L use the larger and smaller attention changes. K uses the H background with L’s step size. Compare K with L at the same sign and on the same question. The half-change is the positive score minus the negative score, divided by two.</p>
+        <p>B and D are two candidates among the full vocabulary. The ordinary readout uses the model’s own final normalization. Fixed scale holds its denominator constant across both queries.</p>
+      </details>
+    </aside>
+    <article>
+      <div class="heading">
+        <h2 id="caseTitle" aria-live="polite"></h2>
+        <span id="binding"></span>
+      </div>
+      <p id="caseMeta" class="meta"></p>
+      <div class="switches">
+        <div role="group" aria-label="Question">
+          <button id="askA" aria-pressed="true">Ask A</button>
+          <button id="askC" aria-pressed="false">Ask C</button>
+        </div>
+        <div role="group" aria-label="Readout">
+          <button id="live" aria-pressed="true">Ordinary</button>
+          <button id="fixed" aria-pressed="false">Fixed scale</button>
+        </div>
+      </div>
+      <div class="chart-header"><span>Head 1</span><div><span>D higher</span><span>B higher</span></div><span>B − D</span></div>
+      <div id="bars" role="table" aria-label="B minus D for the selected question"></div>
+      <p id="explain" role="status" class="observation"></p>
+      <div class="note">
+        <h3>Can the two questions share one correction?</h3>
+        <p id="repair"></p>
+        <details>
+          <summary>Compare subsets and the one-turn test</summary>
+          <p>How much would we have to let each B−D score move to fit a straight-line response to the two inputs plus one shared correction? We use the smallest uniform allowance. Each readout gets its own fit. The last row tests a different explanation. It allows each response to turn once along the same projected input.</p>
+          <table id="distances">
+            <thead><tr><th scope="col">Readings</th><th scope="col">Ordinary</th><th scope="col">Fixed</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </details>
+        <h3>The separate two-head test</h3>
+        <p id="primary"></p>
+        <details>
+          <summary>Follow the answer through the edit</summary>
+          <p id="target"></p>
+          <table id="behavior">
+            <thead><tr><th scope="col">State</th><th scope="col">Wins B/D</th><th scope="col">Log P</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <p>The center replaces the attention pattern and splits the B and D slots evenly. The signed step uses the binding to select one endpoint for both questions. Log P uses the full vocabulary and natural logs.</p>
+          <h3>Where did the attention go?</h3>
+          <p>These are weights on the two input positions for the selected question. The remaining attention goes to all other positions, including the question itself.</p>
+          <div class="switches">
+            <div role="group" aria-label="Show the attention weights for one head">
+              <button id="firstHead" aria-pressed="true">Head 1</button>
+              <button id="thirdHead" aria-pressed="false">Head 3</button>
+            </div>
+          </div>
+          <table id="allocation" aria-label="Attention on positions B and D">
+            <thead><tr><th scope="col">Stage</th><th scope="col">B</th><th scope="col">D</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <p id="move" role="status"></p>
+        </details>
+      </div>
+    </article>
+  </section>
+
+  <section id="context" aria-label="Context matching" hidden>
+    <aside>
+      <h2>Choose a block</h2>
+      <label for="block">Token pair and source</label>
+      <select id="block"></select>
+      <p>A block holds one token and one text source fixed. Gemma and Llama can give the same token different integer IDs.</p>
+      <p>Rows choose axes fitted on one class of contexts. Columns choose where those axes are evaluated. A larger number means closer agreement between the two models’ responses.</p>
+      <details>
+        <summary>Scope of the data</summary>
+        <p>These are the twelve mixture-of-factor-analyzers blocks at the original dose. The values are correlations rounded to four decimals. The overall comparison weights each block by its number of classes minus one.</p>
+      </details>
+    </aside>
+    <article>
+      <div class="heading"><h2 id="blockTitle" aria-live="polite"></h2><span id="source"></span></div>
+      <p id="blockMeta" class="meta"></p>
+      <div class="switches">
+        <div role="group" aria-label="Highlight a choice">
+          <button id="own" aria-pressed="true">Match each</button>
+          <button id="reuse" aria-pressed="false">Reuse one</button>
+          <button id="away" aria-pressed="false">Mismatches</button>
+        </div>
+      </div>
+      <div class="tableWrap"><table id="matrix" aria-label="Mean agreement of fitted axes on context sets"></table></div>
+      <p id="mean" role="status" class="observation"></p>
+      <h3>Which comparison matters?</h3>
+      <p id="lesson"></p>
+      <p>The best constant row is chosen after seeing this block. Its score is optimistic. A real selection rule would have to choose before measuring the new contexts.</p>
+    </article>
+  </section>
+  <footer>
+    <span>Do features travel? &nbsp; / &nbsp; Saved measurements</span>
+    <span id="command"></span>
+  </footer>
+</main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

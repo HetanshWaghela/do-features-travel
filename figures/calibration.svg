@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 478" width="1200" height="478" role="img" aria-labelledby="title desc">
+<title id="title">Recalibration changed both curves</title><desc id="desc">On the same 406 anchors, the matched correlation rose from −0.028 to 0.174. Random directions also rose, from −0.026 to 0.164.</desc>
+<rect x="0" y="0" width="1200" height="478" rx="0" fill="#f7f4eb"/>
+<text x="50" y="49" fill="#006959" text-anchor="start" font-family="Courier New, Courier, monospace" font-size="21" font-weight="700" letter-spacing="1.5" font-style="normal">CALIBRATION  /  406 SHARED ANCHORS</text>
+<text x="1150" y="49" fill="#445872" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="21" font-weight="700" letter-spacing="0" font-style="normal">KL RANK AGREEMENT</text>
+<path d="M50.00,70.00 L1150.00,70.00" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="51" y="131" fill="#101e30" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="43" font-weight="400" letter-spacing="0" font-style="normal">A control that moves with the signal</text>
+<text x="282.59999999999997" y="200" fill="#445872" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">−0.04</text>
+<path d="M282.60,215.00 L282.60,383.00" stroke="#cbd2cf" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text x="423.4" y="200" fill="#445872" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">0.00</text>
+<path d="M423.40,215.00 L423.40,383.00" stroke="#445872" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="564.2" y="200" fill="#445872" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">0.04</text>
+<path d="M564.20,215.00 L564.20,383.00" stroke="#cbd2cf" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text x="705.0" y="200" fill="#445872" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">0.08</text>
+<path d="M705.00,215.00 L705.00,383.00" stroke="#cbd2cf" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text x="845.8" y="200" fill="#445872" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">0.12</text>
+<path d="M845.80,215.00 L845.80,383.00" stroke="#cbd2cf" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text x="986.6" y="200" fill="#445872" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">0.16</text>
+<path d="M986.60,215.00 L986.60,383.00" stroke="#cbd2cf" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text x="51" y="268" fill="#101e30" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="0" font-style="normal">Matched</text>
+<path d="M324.58,260.00 L1034.53,260.00" stroke="#006959" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="324.58" cy="260.00" r="10" fill="#f7f4eb" stroke="#006959" stroke-width="4"/>
+<circle cx="1034.53" cy="260.00" r="11" fill="#006959" stroke="none" stroke-width="0"/>
+<text x="324.57796557046464" y="237" fill="#006959" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="22" font-weight="700" letter-spacing="0" font-style="normal">−0.028</text>
+<text x="1056.5270297281475" y="268" fill="#006959" text-anchor="start" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">+0.174</text>
+<text x="51" y="358" fill="#101e30" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="0" font-style="normal">Random axis</text>
+<path d="M332.96,350.00 L1000.56,350.00" stroke="#a13c1b" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="332.96" cy="350.00" r="10" fill="#f7f4eb" stroke="#a13c1b" stroke-width="4"/>
+<circle cx="1000.56" cy="350.00" r="11" fill="#a13c1b" stroke="none" stroke-width="0"/>
+<text x="332.9581208235311" y="327" fill="#a13c1b" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="22" font-weight="700" letter-spacing="0" font-style="normal">−0.026</text>
+<text x="1022.5551835119559" y="358" fill="#a13c1b" text-anchor="start" font-family="Courier New, Courier, monospace" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">+0.164</text>
+<circle cx="263.00" cy="432.00" r="9" fill="#f7f4eb" stroke="#445872" stroke-width="3"/>
+<text x="287" y="440" fill="#445872" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" letter-spacing="0" font-style="normal">One shared strength</text>
+<circle cx="641.00" cy="432.00" r="10" fill="#445872" stroke="none" stroke-width="0"/>
+<text x="665" y="440" fill="#445872" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" letter-spacing="0" font-style="normal">Separate strengths</text>
+</svg>

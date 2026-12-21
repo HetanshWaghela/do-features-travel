@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 578" width="1200" height="578" role="img" aria-labelledby="title desc">
+<title id="title">Which intervention gets a higher correlation?</title><desc id="desc">Matched minus random direction on each of 16 factors. The matched intervention wins on 7 factors. The random direction wins on the others.</desc>
+<rect x="0" y="0" width="1200" height="578" rx="0" fill="#f7f4eb"/>
+<text x="50" y="49" fill="#006959" text-anchor="start" font-family="Courier New, Courier, monospace" font-size="21" font-weight="700" letter-spacing="1.5" font-style="normal">IDENTITY  /  LOGIT CHANGES</text>
+<text x="1150" y="49" fill="#445872" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="21" font-weight="700" letter-spacing="0" font-style="normal">FIRST HELD-OUT CORRELATION</text>
+<path d="M50.00,70.00 L1150.00,70.00" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="50" y="135" fill="#101e30" text-anchor="start" font-family="Georgia, Times New Roman, serif" font-size="42" font-weight="400" letter-spacing="0" font-style="normal">Matched beats random in 7 of 16 comparisons</text>
+<path d="M146.00,427.25 L1146.00,427.25" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="126" y="434.25" fill="#445872" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="20" font-weight="400" letter-spacing="0" font-style="normal">−0.03</text>
+<path d="M146.00,385.50 L1146.00,385.50" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="126" y="392.5" fill="#445872" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="20" font-weight="400" letter-spacing="0" font-style="normal">−0.02</text>
+<path d="M146.00,343.75 L1146.00,343.75" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="126" y="350.75" fill="#445872" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="20" font-weight="400" letter-spacing="0" font-style="normal">−0.01</text>
+<path d="M146.00,302.00 L1146.00,302.00" stroke="#445872" stroke-width="2.4" stroke-dasharray="none"/>
+<text x="126" y="309" fill="#445872" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="20" font-weight="400" letter-spacing="0" font-style="normal">0</text>
+<path d="M146.00,260.25 L1146.00,260.25" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="126" y="267.25" fill="#445872" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="20" font-weight="400" letter-spacing="0" font-style="normal">+0.01</text>
+<path d="M146.00,218.50 L1146.00,218.50" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="126" y="225.5" fill="#445872" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="20" font-weight="400" letter-spacing="0" font-style="normal">+0.02</text>
+<path d="M146.00,176.75 L1146.00,176.75" stroke="#cbd2cf" stroke-width="1" stroke-dasharray="none"/>
+<text x="126" y="183.75" fill="#445872" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="20" font-weight="400" letter-spacing="0" font-style="normal">+0.03</text>
+<path d="M175.00,302.00 L175.00,439.55" stroke="#a13c1b" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="175.00" cy="439.55" r="9" fill="#a13c1b" stroke="none" stroke-width="0"/>
+<text x="175.0" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">104</text>
+<path d="M237.50,302.00 L237.50,401.36" stroke="#a13c1b" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="237.50" cy="401.36" r="9" fill="#a13c1b" stroke="none" stroke-width="0"/>
+<text x="237.5" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">97</text>
+<path d="M300.00,302.00 L300.00,383.73" stroke="#a13c1b" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="300.00" cy="383.73" r="9" fill="#a13c1b" stroke="none" stroke-width="0"/>
+<text x="300.0" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">40</text>
+<path d="M362.50,302.00 L362.50,383.14" stroke="#a13c1b" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="362.50" cy="383.14" r="9" fill="#a13c1b" stroke="none" stroke-width="0"/>
+<text x="362.5" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">265</text>
+<path d="M425.00,302.00 L425.00,365.46" stroke="#a13c1b" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="425.00" cy="365.46" r="9" fill="#a13c1b" stroke="none" stroke-width="0"/>
+<text x="425.0" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">215</text>
+<path d="M487.50,302.00 L487.50,342.35" stroke="#a13c1b" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="487.50" cy="342.35" r="9" fill="#a13c1b" stroke="none" stroke-width="0"/>
+<text x="487.5" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">263</text>
+<path d="M550.00,302.00 L550.00,330.66" stroke="#a13c1b" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="550.00" cy="330.66" r="9" fill="#a13c1b" stroke="none" stroke-width="0"/>
+<text x="550.0" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">360</text>
+<path d="M612.50,302.00 L612.50,321.71" stroke="#a13c1b" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="612.50" cy="321.71" r="9" fill="#a13c1b" stroke="none" stroke-width="0"/>
+<text x="612.5" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">175</text>
+<path d="M675.00,302.00 L675.00,308.73" stroke="#a13c1b" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="675.00" cy="308.73" r="9" fill="#a13c1b" stroke="none" stroke-width="0"/>
+<text x="675.0" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">236</text>
+<path d="M737.50,302.00 L737.50,287.08" stroke="#006959" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="737.50" cy="287.08" r="9" fill="#006959" stroke="none" stroke-width="0"/>
+<text x="737.5" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">29</text>
+<path d="M800.00,302.00 L800.00,284.75" stroke="#006959" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="800.00" cy="284.75" r="9" fill="#006959" stroke="none" stroke-width="0"/>
+<text x="800.0" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">329</text>
+<path d="M862.50,302.00 L862.50,283.88" stroke="#006959" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="862.50" cy="283.88" r="9" fill="#006959" stroke="none" stroke-width="0"/>
+<text x="862.5" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">240</text>
+<path d="M925.00,302.00 L925.00,278.18" stroke="#006959" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="925.00" cy="278.18" r="9" fill="#006959" stroke="none" stroke-width="0"/>
+<text x="925.0" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">300</text>
+<path d="M987.50,302.00 L987.50,277.35" stroke="#006959" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="987.50" cy="277.35" r="9" fill="#006959" stroke="none" stroke-width="0"/>
+<text x="987.5" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">339</text>
+<path d="M1050.00,302.00 L1050.00,250.56" stroke="#006959" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="1050.00" cy="250.56" r="9" fill="#006959" stroke="none" stroke-width="0"/>
+<text x="1050.0" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">292</text>
+<path d="M1112.50,302.00 L1112.50,205.36" stroke="#006959" stroke-width="5" stroke-dasharray="none"/>
+<circle cx="1112.50" cy="205.36" r="9" fill="#006959" stroke="none" stroke-width="0"/>
+<text x="1112.5" y="479" fill="#101e30" text-anchor="middle" font-family="Courier New, Courier, monospace" font-size="21" font-weight="400" letter-spacing="0" font-style="normal">65</text>
+<text x="50" y="480" fill="#445872" text-anchor="start" font-family="Courier New, Courier, monospace" font-size="20" font-weight="700" letter-spacing="0" font-style="normal">ID</text>
+<rect x="51" y="524" width="15" height="15" rx="0" fill="#a13c1b"/>
+<text x="81" y="540" fill="#a13c1b" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">Random higher</text>
+<rect x="334" y="524" width="15" height="15" rx="0" fill="#006959"/>
+<text x="364" y="540" fill="#006959" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="0" font-style="normal">Matched higher</text>
+<text x="1148" y="540" fill="#445872" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" letter-spacing="0" font-style="normal">Sorted by paired difference</text>
+</svg>
