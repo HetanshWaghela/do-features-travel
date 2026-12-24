@@ -1,5 +1,7 @@
 <h1 align="center"><img src="figures/cover.svg" width="100%" alt="Do features travel? Feature matching and interventions in Gemma, Llama and Pythia"></h1>
 
+<p align="center"><b><a href="https://hetanshwaghela.github.io/do-features-travel/">Try it in your browser</a></b></p>
+
 <p align="center">
   <a href="HISTORY.md">Experiment&nbsp;history</a> &nbsp; · &nbsp;
   <a href="casebook.html">Interactive&nbsp;casebook</a> &nbsp; · &nbsp;
